@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { LogoutButton } from "@repo/ui";
+import { LogoutButton, ThemeSwitch } from "@repo/ui";
 
 export const Navbar = () => {
   return (
@@ -14,7 +14,12 @@ export const Navbar = () => {
         />
       </div>
       <div className="flex items-center justify-between m-3">
-        <LogoutButton />
+        <div className="ml-1 mr-2">
+          <LogoutButton />
+        </div>
+        <div className="mx-1">
+          <ThemeSwitch />
+        </div>
       </div>
     </nav>
   );
